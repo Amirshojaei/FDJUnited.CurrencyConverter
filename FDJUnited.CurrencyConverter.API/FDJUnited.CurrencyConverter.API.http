@@ -1,0 +1,6 @@
+@FDJUnited.CurrencyConverter.API_HostAddress = http://localhost:5147
+
+GET {{FDJUnited.CurrencyConverter.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

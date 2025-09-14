@@ -1,0 +1,28 @@
+[
+  {
+    "ContainingType": "FDJUnited.CurrencyConverter.API.Controllers.ExchangeController",
+    "Method": "Convert",
+    "RelativePath": "ExchangeService",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FDJUnited.CurrencyConverter.API.Models.ConvertRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "FDJUnited.CurrencyConverter.API.Models.ConvertResponse",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

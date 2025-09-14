@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35931.197
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FDJUnited.CurrencyConverter.Domain", "FDJUnited.CurrencyConverter.Domain\FDJUnited.CurrencyConverter.Domain.csproj", "{4ACFFC91-0C6D-4FBA-8FD8-55D9517FC55B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FDJUnited.CurrencyConverter.Application", "FDJUnited.CurrencyConverter.Application\FDJUnited.CurrencyConverter.Application.csproj", "{E643D989-7380-4DB4-BF97-843D794B474A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FDJUnited.CurrencyConverter.Infrastructure", "FDJUnited.CurrencyConverter.Infrastructure\FDJUnited.CurrencyConverter.Infrastructure.csproj", "{352EC2CD-3EB4-47AB-B226-81CB2EB57FB4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FDJUnited.CurrencyConverter.API", "FDJUnited.CurrencyConverter.API\FDJUnited.CurrencyConverter.API.csproj", "{D06239FD-ABE7-4A8B-A4BD-1207BC3F5E19}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FDJUnited.CurrencyConverter.UnitTest", "FDJUnited.CurrencyConverter.UnitTest\FDJUnited.CurrencyConverter.UnitTest.csproj", "{FCFF9658-EC71-4E01-86E3-5062ED606F97}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4ACFFC91-0C6D-4FBA-8FD8-55D9517FC55B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4ACFFC91-0C6D-4FBA-8FD8-55D9517FC55B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4ACFFC91-0C6D-4FBA-8FD8-55D9517FC55B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4ACFFC91-0C6D-4FBA-8FD8-55D9517FC55B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E643D989-7380-4DB4-BF97-843D794B474A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E643D989-7380-4DB4-BF97-843D794B474A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E643D989-7380-4DB4-BF97-843D794B474A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E643D989-7380-4DB4-BF97-843D794B474A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{352EC2CD-3EB4-47AB-B226-81CB2EB57FB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{352EC2CD-3EB4-47AB-B226-81CB2EB57FB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{352EC2CD-3EB4-47AB-B226-81CB2EB57FB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{352EC2CD-3EB4-47AB-B226-81CB2EB57FB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D06239FD-ABE7-4A8B-A4BD-1207BC3F5E19}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D06239FD-ABE7-4A8B-A4BD-1207BC3F5E19}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D06239FD-ABE7-4A8B-A4BD-1207BC3F5E19}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D06239FD-ABE7-4A8B-A4BD-1207BC3F5E19}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FCFF9658-EC71-4E01-86E3-5062ED606F97}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCFF9658-EC71-4E01-86E3-5062ED606F97}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCFF9658-EC71-4E01-86E3-5062ED606F97}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCFF9658-EC71-4E01-86E3-5062ED606F97}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6165E0E9-4870-433C-8349-7AC5CA5E8420}
+	EndGlobalSection
+EndGlobal

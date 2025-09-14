@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\FDJUnited.CurrencyConverter.API.props" />
+</Project>
